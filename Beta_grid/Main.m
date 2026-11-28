@@ -72,7 +72,7 @@ paraFPPA.gamma = 950.48;
 paraFPPA.rho   = 2.50e-4;
 paraFPPA.beta  = 8.00e-4;
 
-% ---------- Reference solution and constants of Theorem 1 ----------
+% ---------- Reference solution and constants ----------
 u_dag = A\y;
 BA1 = B1/A;
 BA2 = B2/A;

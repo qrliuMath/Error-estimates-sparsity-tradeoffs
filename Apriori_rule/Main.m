@@ -81,7 +81,7 @@ I2 = find(abs(B2*u_dag) > 1e-6*max(abs(B2*u_dag)));
 c1  = 2*max_sign_norm(BA1(I1,:));
 c2  = 2*max_sign_norm(BA2(I2,:));
 
-% ---------- Theorem 5 (b): lambda_j = beta_j*delta ----------
+% ---------- lambda_j = beta_j*delta ----------
 Beta  = [1e-2, 1e-1];
 sigma_list = [0.0005,0.001,0.005,0.01,0.02];
 ms = length(sigma_list);

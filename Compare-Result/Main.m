@@ -68,6 +68,12 @@ paraFPPA.MaxIter = MaxIter;
 paraFPPA.beta    = 8.00e-4;
 paraFPPA.lambda  = [2.37e-4, 0.25];
 
+
+% Step sizes follow alpha_j = vartheta/(rho*||B_hat_[j]||_2^2 + beta) and
+% gamma = vartheta/(rho*||B_hat_[d+1]||_2^2 + beta), with one scalar vartheta:
+% 0.998 for PB-FPPA (block norms 10.02497, 1787.82309, 1) and 0.990 for FPPA
+% (||B_hat||_2 = 1787.82309).  The values below are rounded from this rule.
+
 % FPPA: a single scalar step
 paraFPPA.rho   = 2.40e-5;
 paraFPPA.alpha = 1.29e-2;
